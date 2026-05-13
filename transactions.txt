@@ -8,3 +8,16 @@ Result: Frieza has been defeated! Goku wins!
 
 ---
 
+=== Battle Report ===
+Fighter: Goku
+Opponent: Frieza
+
+Goku lost their turn.
+Frieza attacked for 85 damage.
+Goku lost their turn.
+Frieza attacked for 85 damage.
+
+Result: Goku has been defeated. Frieza wins!
+
+---
+
