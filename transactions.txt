@@ -1,0 +1,10 @@
+=== Battle Report ===
+Fighter: Goku
+Opponent: Frieza
+
+Goku attacked for 180 damage.
+
+Result: Frieza has been defeated! Goku wins!
+
+---
+
